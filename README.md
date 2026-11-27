@@ -2,6 +2,12 @@
 
 Matcha is a dating app for shared interests and meaningful connections. Build a profile, discover people nearby, and chat when interest is mutual.
 
+## Design
+
+[![Matcha design](https://img.shields.io/badge/Matcha_design-open-883578?style=for-the-badge)](design/Matcha%20Preview.pdf)
+
+The PDF includes the design system and 64 desktop and mobile screens in light and dark themes. [Open the editable FigCraft file](design/Matcha.figcraft).
+
 ## Run locally
 
 You need Docker Compose. Copy the example settings, replace the placeholder DB password in both database settings, then start the app:
